@@ -8,4 +8,9 @@
   * 相方が到着した場合は`{"result": "connected", "room_name": <room_name>}`が返ってくる。チャットの処理へ移行してください。
   * 相方が到着してない場合には`{"result": "waiting", "room_name": <room_name>}`が返ってくる。少し時間をおいて、もう一度GETしてくらはい
 
-## 
+## チャットを行う
+- `curl -X POST <url>/api/v0/rooms/{:roomname} -d "username=<username> -d "message=<message> -d "perfume=<true/false>"`でメッセージを投稿
+- `curl -X GET <url>/api/v0/rooms/{:roomname}`でメッセージを取得
+  * 今は100件分を取得
+
+## ルームを閉じる処理を書くべきだと思うが、とりあえずはおいておく
