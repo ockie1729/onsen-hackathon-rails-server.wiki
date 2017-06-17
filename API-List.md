@@ -13,5 +13,6 @@
   * 成功すると`{"result": "created"}`が返ってくる
 - `curl -X GET <url>/api/v0/rooms/{:roomname}`でメッセージを取得
   * 今は100件分を取得
-  * `{}`
+  * 基本は時間が最近からの順になっているはず
+  * `[{"username":<username>,"message":<massage>,"perfume":<true/false>,"created_at":"0000-00-00T00:00:00.000Z"}, ...]`
 ## ルームを閉じる処理を書くべきだと思うが、とりあえずはなし
