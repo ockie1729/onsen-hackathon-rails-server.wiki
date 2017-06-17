@@ -10,7 +10,8 @@
 
 ## チャットを行う
 - `curl -X POST <url>/api/v0/rooms/{:roomname} -d "username=<username> -d "message=<message> -d "perfume=<true/false>"`でメッセージを投稿
+  * 成功すると`{"result": "created"}`が返ってくる
 - `curl -X GET <url>/api/v0/rooms/{:roomname}`でメッセージを取得
   * 今は100件分を取得
-
+  * `{}`
 ## ルームを閉じる処理を書くべきだと思うが、とりあえずはなし
